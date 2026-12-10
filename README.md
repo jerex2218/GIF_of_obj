@@ -4,7 +4,9 @@
 
 ## Результат
 
-[Анимация аэролодки](airboat_animation.gif)
+<img width="720" height="520" alt="airboat_animation" src="https://github.com/user-attachments/assets/1839921b-1a98-4aab-86b3-5f1548285692" />
+
+
 
 ## Файлы проекта
 
